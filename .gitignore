@@ -1,0 +1,16 @@
+# Nunca subir ROMs ou saves
+*.gb
+*.gbc
+*.gba
+*.sav
+*.srm
+*.state*
+
+# Arquivos compactados e temporários
+*.zip
+*.7z
+*.rar
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+# Changelog
+
+## v1.4 (2026-11-26)
+
+Revisão completa sobre a tradução `v1.3a` (*Evil Darkness / L_Victor*), gerada como patch `.ips` único aplicável diretamente sobre a ROM japonesa limpa.
+
+### Correções técnicas e gráficas
+- Revertidos bytes espúrios fora de blocos de texto nos endereços `0x1C882` (Banco `07`) e `0x298A5` (Banco `0A`).
+- Restaurados os tile IDs de sprite em `0x0852D` (`5E 5F 60 61`), corrigindo NPCs da vila de testes que apareciam como blocos/portas `16x16`.
+- Reponteiramento limpo (sem alteração de tamanho líquido dos blocos) das tabelas de personagens (`0x1522–0x160C`), nomes de cartas (`0x1A83–0x1A89`) e descrições de cartas (`0x1B2CD–0x1B2DB`).
+- Edição dos tiles 2bpp da tela título (`0x34405–0x34454` e `0x34505–0x34554`) para corrigir **`SAINT SEYA`** para **`SAINT SEiYA`** mantendo a fonte original.
+- Atualização do texto da tela título de `PATCH 1.3a` para `PATCH 1.4` e `SAINT SEYA BR` para `SAINT SEIYA BR`.
+- Recálculo dos checksums de cabeçalho (`0xE8`) e global (`0x5FED`) da ROM.
+
+### Correções de texto, gramática e terminologia
+- Traduzidos blocos remanescentes em espanhol (diálogo de Kanon/Dragão Marinho, Escudo do Santuário, Chefe Ogata, falas de combate e descrições como *R.Sangue*, *Feito!*, *Vazio*, *Ficou bom?*, *Ha ha ha!*, *Agora*).
+- Removidos sinais de exclamação invertidos (`¡`) e corrigido o caractere `?` (`0x73`) para `â` (`0x34`) em *Atlântico*, *ânfora* e *Câncer*.
+- Corrigidos falsos cognatos e construções artificiais (*cova* → *caverna*, *Pronto* → *Rápido*, *Mandarei-os* → *Mando vocês*, *Tu é um* → *Você é um*, *falar sobre.* → *falar disso.*, entre outros).
+- Atualizada a ortografia e acentuação (*Seiya*, *jóvens* → *jovens*, *átras* → *atrás*, *Fênix*, *guardiães*, *Parabéns*, *demônio*, *salvo*, *Bem-vindos!*, *sorri!*, *ideia*, *Para Poseidon*, *Voo Mortal*).
+- Padronizados nomes de personagens, golpes e cartas (*Aiolia*, *Milo*, *Mu*, *Camus*, *Bian*, *Moses*, *Docrates*, *Odin*, *Algethi*, *Capella*, *Tétis*, *Algol*, *Krishna*, *Meteoro de Pégaso*, *Cólera do Dragão*, *Corrente Nebulosa*, *Trovão Aurora*, *Relâmpago de Plasma*, *Tesouro do Céu*, *Onda Relâmpago*, *Golpe dos Mil Braços*, *Rendição Divina*, *Turbilhão de Pégaso*, *Dragão Voador*, *Sismo* → *Tremor* / *Terremoto*, *Tonfa*, *Corrente*, *Nunchaku*).
