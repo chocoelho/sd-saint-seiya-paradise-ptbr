@@ -1,6 +1,6 @@
-# Bestiário dos Chefes: SD Saint Seiya Paradise (PT-BR v1.4)
+# Bestiário dos Chefes: SD Saint Seiya Paradise (PT-BR v2.0)
 
-Lista com os atributos reais de todos os chefes e subchefes de **Saint Paradise - Saikyou no Senshi-tachi** (Game Boy, Bandai, 1992), feita para a revisão **v1.4** da tradução.
+Lista com os atributos reais de todos os chefes e subchefes de **Saint Paradise - Saikyou no Senshi-tachi** (Game Boy, Bandai, 1992), feita para a revisão **v2.0** da tradução.
 
 > **Aviso de spoilers:** A tabela mostra os encontros em ordem até o final do Capítulo 3. Para consultar o manual sem spoilers, veja [MANUAL.md](./MANUAL.md). Para o passo a passo da campanha, veja [DETONADO.md](./DETONADO.md).
 

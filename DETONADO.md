@@ -1,6 +1,6 @@
-# Detonado e Guia de Progressão: SD Saint Seiya Paradise (PT-BR v1.4)
+# Detonado e Guia de Progressão: SD Saint Seiya Paradise (PT-BR v2.0)
 
-Passo a passo da campanha e uso das cartas-chave de **Saint Paradise - Saikyou no Senshi-tachi** (Game Boy, Bandai, 1992), feito para a revisão **v1.4** da tradução.
+Passo a passo da campanha e uso das cartas-chave de **Saint Paradise - Saikyou no Senshi-tachi** (Game Boy, Bandai, 1992), feito para a revisão **v2.0** da tradução.
 
 > **Aviso de spoilers:** Este guia mostra a ordem dos eventos, os chefes e onde usar as cartas-chave da história. Para ver regras, atributos dos personagens, técnicas, cartas e lojas sem spoilers, use o [Manual do Jogador](./MANUAL.md). Os atributos completos dos chefes estão em [BESTIARIO.md](./BESTIARIO.md).
 
@@ -29,8 +29,8 @@ Passo a passo da campanha e uso das cartas-chave de **Saint Paradise - Saikyou n
 1. Fale com **Mu** em Áries para preparar as armaduras e siga pelas Doze Casas.
 2. **Touro e Gêmeos (`Corr.` e `Touro`):** **Aldebaran** tem `HP 1500` e dá o aviso sobre Gêmeos. Contra **Arm.Gêmeos** (`HP 9999`), não tente vencer no ataque: use **`Corr.`** dentro da Casa de Gêmeos para escapar da ilusão. A carta **`Touro`** derruba a coluna no caminho.
 3. **Câncer / Yomotsu (`Shunrei`):** No Yomotsu, use **`Shunrei`** para voltar aos Cinco Picos e sair do labirinto. Derrote **M.da Morte** (`HP 1900`).
-4. **Leão (`Cássios`):** Contra **Aiolia** (`HP 2000`), use **`Cássios`** para quebrar o controle mental.
-5. **Virgem (`Shaka` e `Raio`):** Vença **Shaka** (`HP 2300`). As cartas **`Raio`** e **`Shaka`** liberam a área escura e a saída depois da casa.
+4. **Leão (`Cássios` e `Raio`):** Contra **Aiolia** (`HP 2000`), use **`Cássios`** para quebrar o controle mental. Depois da casa de Leão, use **`Raio`** na sala escura para iluminar o caminho.
+5. **Virgem (`Shaka`):** Vença **Shaka** (`HP 2300`) e use a carta **`Shaka`** para liberar a saída depois da casa.
 6. **Escorpião a Peixes (`Excal.` e `Meteoro`):** Vença **Milo** (`HP 2000`), **Shura** (`HP 2500`), **Camus** (`HP 600`) e **Afrodite** (`HP 400`). Use **`Excal.`** para cortar o mato e **`Meteoro`** para limpar as rosas depois de Peixes (`Meteoro` também é vendida nas Lojas 2 a 6 por `80G`).
 7. **Salão do Patriarca (`Saga`):** Use **`Saga`** na Porta 2 e enfrente **Patriarca** (`HP 2150`) e **Saga** (`HP 2800`) para salvar Athena e fechar o Capítulo 2.
 
@@ -47,7 +47,7 @@ Passo a passo da campanha e uso das cartas-chave de **Saint Paradise - Saikyou n
 
 ## Extra: Vila Tecno
 
-> **Aviso de spoilers:** Esta seção revela um easter egg opcional do jogo.
+> **Aviso de spoilers:** Esta seção revela um segredo opcional do jogo.
 
 Perto de Tóquio fica a **Vila Tecno**, criada em homenagem aos desenvolvedores do jogo (passar por ela não é obrigatório para terminar a história).
 

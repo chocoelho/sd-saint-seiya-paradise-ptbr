@@ -1,6 +1,6 @@
-# Manual do Jogador: SD Saint Seiya Paradise (PT-BR v1.4)
+# Manual do Jogador: SD Saint Seiya Paradise (PT-BR v2.0)
 
-Manual em português para **Saint Paradise - Saikyou no Senshi-tachi** (Game Boy, Bandai, 1992), feito para a revisão **v1.4** da tradução.
+Manual em português para **Saint Paradise - Saikyou no Senshi-tachi** (Game Boy, Bandai, 1992), feito para a revisão **v2.0** da tradução.
 
 > Todos os números, cartas, preços, lojas e regras deste manual foram conferidos direto no jogo. Para evitar spoilers, o passo a passo da campanha e a lista de chefes ficaram em [DETONADO.md](./DETONADO.md) e [BESTIARIO.md](./BESTIARIO.md).
 
@@ -13,7 +13,7 @@ Manual em português para **Saint Paradise - Saikyou no Senshi-tachi** (Game Boy
 3. [Personagens, Atributos e Armaduras](#3-personagens-atributos-e-armaduras)
 4. [Técnicas e Combate](#4-técnicas-e-combate)
 5. [Cartas e Lojas](#5-cartas-e-lojas)
-6. [Glossário da Tradução v1.4](#6-glossário-da-tradução-v14)
+6. [Glossário da Tradução](#6-glossário-da-tradução)
 7. [Bastidores e Dados Ocultos](#7-bastidores-e-dados-ocultos)
 
 > **Guias com spoilers:**
@@ -48,7 +48,7 @@ Manual em português para **Saint Paradise - Saikyou no Senshi-tachi** (Game Boy
 
 ### Tela Inicial e Salvamento
 
-Na tela inicial aparecem **`Novo`** e **`Continuar`**, com dois espaços salvos na bateria (**SRAM**) do cartucho (`Arquivo 1` e `Arquivo 2`), mostrando o capítulo e o nível (`1.Cap. Nível` / `2.Cap. Nível`). O jogo não usa senhas.
+Na tela inicial aparecem **`Novo`** e **`Continuar`**, com dois espaços salvos na bateria interna do cartucho (`Arquivo 1` e `Arquivo 2`), mostrando o capítulo e o nível (`1.Cap. Nível` / `2.Cap. Nível`). O jogo não usa senhas.
 
 - **Onde dá para salvar:** Em alguns mapas e eventos o jogo bloqueia o salvamento e avisa na tela (`Não pode salvar.`).
 - **Velocidade (`Texto` e `Luta`):** Vão de **`1` a `6`** (`Texto 1 2 3 4 5 6` e `Luta 1 2 3 4 5 6`), onde **`1` é mais rápido** e **`6` é mais lento** (padrão **`4`**). Controlam o tempo de pausa dos diálogos e das mensagens de combate.
@@ -143,17 +143,17 @@ O jogo tem **68 cartas comuns** e o registro especial **`Ar.Nova`**. Cartas que 
 
 | Carta | Descrição no Jogo | Preço | Efeito Real | Onde Conseguir |
 | :--- | :--- | :---: | :--- | :--- |
-| `Erva` | `Recupera HP` | `10G` | Recupera `+20 HP` de 1 aliado | Lojas `2, 3, 4, 5, 6` / Baús Cap. 1 e 2 / Drop de inimigos |
-| `Marin` | `Recupera HP` | `18G` | Recupera `+40 HP` de 1 aliado | Lojas `0, 2, 3, 4, 5` / Baús Cap. 1 e 2 / Drop de inimigos |
+| `Erva` | `Recupera HP` | `10G` | Recupera `+20 HP` de 1 aliado | Lojas `2, 3, 4, 5, 6` / Baús Cap. 1 e 2 / Cai de inimigos |
+| `Marin` | `Recupera HP` | `18G` | Recupera `+40 HP` de 1 aliado | Lojas `0, 2, 3, 4, 5` / Baús Cap. 1 e 2 / Cai de inimigos |
 | `Shina` | `Recupera HP` | `25G` | Recupera `+60 HP` de 1 aliado | Lojas `2, 3, 4, 5, 6` / Baús Cap. 1 a 3 |
 | `Kiki` | `Recupera CP` | `38G` | Recupera `+40 CP` de 1 aliado | Lojas `2, 3, 4, 5, 6` / Baús Cap. 1 e 2 |
-| `Mestre` | `Recupera CP` | `80G` | Recupera `+60 CP` de 1 aliado | Baús Cap. 1 a 3 / Drop de inimigos |
-| `Mu` | `Cura todos` | `150G` | Enche todo o **HP e CP** do grupo | Lojas `0, 1, 2` / Baús Cap. 1 a 3 / Drop de inimigos |
-| `Antíd.` | `Cura envenenam.` | `10G` | Cura Envenenamento | Lojas `0, 1, 2, 3` / Baús Cap. 1 a 3 / Drop de inimigos |
+| `Mestre` | `Recupera CP` | `80G` | Recupera `+60 CP` de 1 aliado | Baús Cap. 1 a 3 / Cai de inimigos |
+| `Mu` | `Cura todos` | `150G` | Enche todo o **HP e CP** do grupo | Lojas `0, 1, 2` / Baús Cap. 1 a 3 / Cai de inimigos |
+| `Antíd.` | `Cura envenenam.` | `10G` | Cura Envenenamento | Lojas `0, 1, 2, 3` / Baús Cap. 1 a 3 / Cai de inimigos |
 | `Minu` | `Cura confusão` | `80G` | Cura Confusão | Baús Cap. 1 e 2 |
-| `Gelo` | `Cura congelamen.` | `20G` | Cura Congelamento | Lojas `0, 1, 2` / Baú Cap. 2 / Drop de inimigos |
+| `Gelo` | `Cura congelamen.` | `20G` | Cura Congelamento | Lojas `0, 1, 2` / Baú Cap. 2 / Cai de inimigos |
 | `Cascata` | `Cura indecisão` | `22G` | Cura Hesitação/Indecisão | Lojas `0, 1, 2, 3` / Baús Cap. 1 e 2 |
-| `Desp.` | `Cura paralisia` | `20G` | Cura Paralisia | Lojas `0, 1, 2, 3` / Baús Cap. 1 e 2 / Drop de inimigos |
+| `Desp.` | `Cura paralisia` | `20G` | Cura Paralisia | Lojas `0, 1, 2, 3` / Baús Cap. 1 e 2 / Cai de inimigos |
 | `Armad.` | `Recupera CP` | `20G` | Recupera `+20 CP` de 1 aliado | Loja `0` / Baús Cap. 1 e 2 |
 | `A-Vene.` | `Protege veneno` | `80G` | Protege contra Envenenamento | Baú Cap. 1 |
 | `Bronze` | `+Defesa` | `30G` | Aumenta **`+10 Def.`** de 1 aliado | Lojas `0, 1` |
@@ -161,10 +161,10 @@ O jogo tem **68 cartas comuns** e o registro especial **`Ar.Nova`**. Cartas que 
 | `Ouro` | `+Defesa` | `80G` | Aumenta **`+30 Def.`** de 1 aliado | Baú Cap. 2 |
 | `Athena` | `Revive ferido` | `30G` | Revive aliado com **HP e CP cheios** | Lojas `0, 1, 2, 3, 4` / Baús Cap. 1 e 2 |
 | `Escudo` | `Protege a todos` | `50G` | Aumenta **`+30 Def.`** em combate | Lojas `0, 1, 2` / Baús Cap. 1 e 2 |
-| `Lágrima` | `Cura cegueira` | `22G` | Cura Cegueira | Lojas `0, 1` / Baú Cap. 2 / Drop de inimigos |
+| `Lágrima` | `Cura cegueira` | `22G` | Cura Cegueira | Lojas `0, 1` / Baú Cap. 2 / Cai de inimigos |
 | `7ºSent.` | `+Ataque` | `80G` | Aumenta **`+30 At.`** de 1 aliado | Baús Cap. 2 e 3 |
 | `BigBang` | `+Ataque` | `80G` | Aumenta **`+50 At.`** de **todos os 4 aliados** | Baú Cap. 2 |
-| `Anel` | `Proteção` | `80G` | **Cancela batalhas aleatórias** contra inimigos de nível `<=` ao do líder | Baús Cap. 3 (x2) |
+| `Anel` | `Proteção` | `80G` | **Cancela batalhas aleatórias** contra inimigos de nível menor ou igual ao do líder | Baús Cap. 3 (x2) |
 | `Nascen.` | `Recp. HP.` | `80G` | Recupera o grupo em pontos específicos do mapa | Baús Cap. 1 a 3 |
 
 ### Cartas de Combate, Armas e Invocações
@@ -173,10 +173,10 @@ O jogo tem **68 cartas comuns** e o registro especial **`Ar.Nova`**. Cartas que 
 | :--- | :--- | :---: | :--- | :--- |
 | `Seiya` | `Usar poder` | `20G` | Executa **`Met. Pégaso`** (poder base `25`) | Loja `0` / Baús Cap. 1 a 3 |
 | `Pégaso` | `Usar poder` | `20G` | Executa **`Turb.Pég.`** (poder base `35`) | Lojas `2, 3, 4, 5` / Baú Cap. 2 |
-| `Shiryu` | `Usar poder` | `20G` | Executa **`Cól. Dragão`** (poder base `25`) | Lojas `0, 1, 2, 3, 4` / Baús Cap. 1 a 3 / Drop de inimigos |
-| `Dragão` | `Usar poder` | `80G` | Executa **`Dragão Voad`** (poder base `45`) | *Sem loja, baú ou drop direto comum* |
+| `Shiryu` | `Usar poder` | `20G` | Executa **`Cól. Dragão`** (poder base `25`) | Lojas `0, 1, 2, 3, 4` / Baús Cap. 1 a 3 / Cai de inimigos |
+| `Dragão` | `Usar poder` | `80G` | Executa **`Dragão Voad`** (poder base `45`) | *Sem loja, baú ou recompensa comum de inimigos* |
 | `Hyoga` | `Usar poder` | `20G` | Executa **`P.Diamante`** (poder base `15`) | Lojas `0, 1, 2, 3` / Baús Cap. 1 a 3 |
-| `Absol.` | `Usar poder` | `80G` | Executa **`P.Diamante`** (poder base `15`) **e congela o alvo** | Baú Cap. 2 / Drop de inimigos |
+| `Absol.` | `Usar poder` | `80G` | Executa **`P.Diamante`** (poder base `15`) **e congela o alvo** | Baú Cap. 2 / Cai de inimigos |
 | `Shun` | `Usar poder` | `20G` | Executa **`C. Nebulosa`** (poder base `20`) | Lojas `2, 3, 4, 5` / Baús Cap. 1 a 3 |
 | `Nebulo.` | `Usar poder` | `50G` | Executa **`C.Relâmpago`** (poder base `45`) | Lojas `0, 1, 2, 3, 4, 5` / Baú Cap. 2 |
 | `Nunch.` | `Arma de ataque` | `80G` | Causa **`60` de dano** | Baú Cap. 2 |
@@ -196,8 +196,8 @@ O jogo tem **68 cartas comuns** e o registro especial **`Ar.Nova`**. Cartas que 
 | `Odin` | `Seiya usa arm.` | `80G` | Muda o visual do líder e dá bônus de armadura (só funciona no Cap. 3) | Evento no Cap. 1 |
 | `Cosmo` | `Rompe Pilar` | `80G` | Quebra pilar no caminho | Baú Cap. 3 |
 | `Sagit.` | `Para Poseidon` | `80G` | Detém Poseidon na batalha | Baú Cap. 3 |
-| `Saga` | `Abre Porta 2` | `80G` | Abre a Porta 2 e avança o evento | Baú Cap. 2 / Drop de inimigos |
-| `Excal.` (Cap. 2) | `Tira mato` | `80G` | Corta o mato que fecha o caminho | Baú Cap. 2 / Drop de inimigos |
+| `Saga` | `Abre Porta 2` | `80G` | Abre a Porta 2 e avança o evento | Baú Cap. 2 / Cai de inimigos |
+| `Excal.` (Cap. 2) | `Tira mato` | `80G` | Corta o mato que fecha o caminho | Baú Cap. 2 / Cai de inimigos |
 | `Camus` | `Quebra muro` | `80G` | Quebra muro no caminho | Baú Cap. 3 |
 | `Corr.` | `Usar em Gêmeos` | `80G` | Quebra a ilusão de Gêmeos | Baú Cap. 2 |
 | `Touro` | `Rompe col.Gêm.` | `80G` | Quebra coluna no caminho | Baú Cap. 2 |
@@ -209,10 +209,10 @@ O jogo tem **68 cartas comuns** e o registro especial **`Ar.Nova`**. Cartas que 
 | `Chave` | `Abre Porta` | `80G` | Abre portas trancadas | Baús Cap. 3 (x6) |
 | `Tomoko` | `???` | `80G` | **Carta secreta:** reinicia o Game Boy para a tela título | Não se consegue jogando (só edição/Game Genie) |
 | `Shunrei` | `Sair do labir.` | `80G` | Tira você do labirinto | Baú Cap. 2 |
-| `Escudo` (x2), `Espada`, `Tonfa`, `Nunch.`, `Lança`, `C.Trip.` | `Esquiva Kanon` *(texto legado)* | `80G` | **As 7 Armas de Libra:** cada uma derruba um dos 7 Pilares | Baús Cap. 3 (1 cada) |
+| `Escudo` (x2), `Espada`, `Tonfa`, `Nunch.`, `Lança`, `C.Trip.` | `Esquiva Kanon` *(texto antigo mantido do original)* | `80G` | **As 7 Armas de Libra:** cada uma derruba um dos 7 Pilares | Baús Cap. 3 (1 cada) |
 | `A. Ouro` | `Arm.Sagitário` | `80G` | Item simbólico (não faz nada ao usar) | - |
 | `Prt.A.D` (x4) | `Parte da A.D.` | `80G` | As 4 partes da Armadura Dourada | Baús Cap. 1 (4 partes) |
-| `Ar.Nova` | *(sem descrição)* | `-` | Registro ligado à vitória contra **Dócrates** | Drop de evento (`Dócrates`) |
+| `Ar.Nova` | *(sem descrição)* | `-` | Registro ligado à vitória contra **Dócrates** | Recompensa de evento (`Dócrates`) |
 
 ### As 7 Lojas do Jogo
 
@@ -230,11 +230,11 @@ Cada loja vende sempre **4 cartas fixas**:
 
 ---
 
-## 6. Glossário da Tradução v1.4
+## 6. Glossário da Tradução
 
 > Os atributos dos chefes ficam separados em [BESTIARIO.md](./BESTIARIO.md) para evitar spoilers.
 
-Em relação à `v1.3a` e aos guias em espanhol, a **v1.4** ajustou o texto para a dublagem e mangá brasileiros e corrigiu dicas que atrapalhavam o jogo:
+Em relação à `v1.3a` e aos guias em espanhol, as revisões `v1.4` e **`v2.0`** ajustaram o texto para a dublagem e mangá brasileiros, corrigiram falantes trocados ou ausentes (como Shun nas cavernas do Monte Fuji, Jisty e Misty) e eliminaram dicas que atrapalhavam o jogo:
 
 - **Carta `Shunrei` no Yomotsu:** Na `v1.3a` o diálogo falava *Tonfa* por engano. Na `v1.4` voltou a indicar **`Shunrei`**.
 - **Casa de Gêmeos:** Saiu a dica falsa de *Touro* que existia na `v1.3a`. A carta certa continua sendo **`Corr.`** (`Correntes`), como o próprio Aldebaran avisa.
@@ -247,11 +247,11 @@ Em relação à `v1.3a` e aos guias em espanhol, a **v1.4** ajustou o texto para
 
 Curiosidades encontradas direto nos arquivos do jogo:
 
-1. **Como funciona o `Anel`:** Enquanto está ativo, antes de começar um combate aleatório, o jogo compara o nível do líder do grupo com o do primeiro inimigo. Se `Nível do Líder >= Nível do Inimigo`, a luta nem começa.
+1. **Como funciona o `Anel`:** Enquanto está ativo, antes de começar um combate aleatório, o jogo compara o nível do líder do grupo com o do primeiro inimigo. Se o nível do líder for maior ou igual ao do inimigo, a luta nem começa.
 2. **Carta secreta `Tomoko`:** Com descrição `???`, não aparece em lojas, baús ou lutas. Quando usada, reinicia o Game Boy direto para a tela título (provável homenagem à programadora **Tomoko**).
 3. **Golpes que multiplicam por nível:** Quando uma técnica chega ao estágio 2 e ao estágio 3 (Seção 4), o custo de CP dobra e triplica (`2x` e `3x`), mas o poder base salta **`3x` e `6x`**.
 4. **Chefes de evento:** Alguns chefes têm números fora do comum por causa das cenas ligadas a eles. `Arm.Gêmeos` (`9999 HP`) pede **`Corr.`**, e `Poseidon` (`9999 HP / 9999 CP / 255 At. / 255 Def.`) pede **`Sinfon.`** e **`Sagit.`**, enquanto chefes como `Camus` (`600 HP`), `Afrodite` (`400 HP`) e `Isaak` (`500 HP`) têm HP menor por conta dos diálogos e golpes da história.
 5. **Paletas e reinício rápido:** O jogo traz 4 paletas visuais alternáveis e reinício rápido segurando **`A + B + Start + Select`**.
-6. **Onde o jogo deixa salvar:** Os dois saves (`Arquivo 1` e `Arquivo 2`) gravam na SRAM do cartucho e checam uma lista de mapas liberados. Funciona nas áreas abertas (Japão, entrada do Monte Fuji, área externa do Santuário, áreas abertas do Santuário Submarino e certas salas com nascente), mas bloqueia (`Não pode salvar.`) dentro de casas, lojas, Doze Casas, salas de chefes e partes internas da caverna do Monte Fuji.
+6. **Onde o jogo deixa salvar:** Os dois arquivos salvos (`Arquivo 1` e `Arquivo 2`) gravam na bateria do cartucho e verificam uma lista de mapas liberados. Funciona nas áreas abertas (Japão, entrada do Monte Fuji, área externa do Santuário, áreas abertas do Santuário Submarino e certas salas com nascente), mas bloqueia (`Não pode salvar.`) dentro de casas, lojas, Doze Casas, salas de chefes e partes internas da caverna do Monte Fuji.
 7. **Menu descartado (`Manual / Seguro / Estado`):** Sobrou nos textos do jogo uma tela de menu de batalha com as opções `Manual`, `Seguro` e `Estado` que nunca é chamada. Na versão final só ficaram os menus de batalha comum, de chefes e de `Continuar / Parar`.
 8. **Homenagem à equipe na Vila Tecno:** A vila opcional homenageia os desenvolvedores do jogo (os mesmos dos créditos): **`Mai`** (*Mai Kazui*), **`Wad`** (*Wada 620*), **`Okki`**, **`Ooishi`**, **`Kiyo`**, **`Ishigami`** (*Hiroki Ishigami*), **`Nakazawa`** (*Hiroshi Nakazawa*) e **`Chefe Ogata`**, e guarda uma pequena interação opcional entre eles.
